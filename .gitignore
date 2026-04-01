@@ -1,0 +1,12 @@
+# Credenciais
+.env
+
+# Imagem gerada
+chart.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/

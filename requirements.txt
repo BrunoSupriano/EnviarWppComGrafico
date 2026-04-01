@@ -1,0 +1,4 @@
+twilio
+matplotlib
+python-dotenv
+requests
